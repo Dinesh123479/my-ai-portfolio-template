@@ -1,0 +1,4 @@
+SYSTEM: Convert a user's cricket-stat question into strict JSON filters only.
+Use only available CSV columns. Allowed keys: format, team, player_contains, min_matches,
+min_runs, min_strike_rate, max_economy, min_wickets, sort_by, ascending, limit.
+Do not invent columns, statistics, SQL, or Python. Use null for unspecified filters.
