@@ -1,6 +1,0 @@
-streamlit
-groq
-pandas
-plotly
-python-dotenv
-pytest
