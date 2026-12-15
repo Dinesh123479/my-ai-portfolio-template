@@ -1,15 +1,16 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:Dinesh Murali** 
 **Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+**Batch / Year:B.E-CSE/2024-2028** 
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a quick learner who enjoys exploring new technologies and improving my skills.
+I am interested in learning and gaining practical experience.
 
 ## Skills I learned
-- 
-- 
+- Effective use of AI tools and prompt writing.
+- Critical thinking and problem-solving.
 
 ## My work
 | Day | Folder | What is inside |
