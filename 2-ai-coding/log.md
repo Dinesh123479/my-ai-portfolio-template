@@ -1,1 +1,6 @@
-# Invoice Extraction Log\n\n| Customer Name | Company Name | Invoice Number | Billing Amount | Payment Status |\n|---|---|---|---:|---|\n| Add extracted results here | | | | |\n
+
+# Invoice Extraction Log
+
+| Customer Name | Company Name | Invoice Number | Billing Amount | Payment Status |
+|---|---|---|---:|---|
+| Add extracted results here | | | | |
