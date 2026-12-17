@@ -1,9 +1,0 @@
-TRIP RECEIPT
-Company Name: Uber
-Customer Name: Arjun Reddy
-Invoice Number: UB-78219
-Invoice Date: 14 December 2026
-Description: Ride from Home to Shopping Mall
-Billing Amount: INR 280.00
-Payment Method: UPI
-Payment Status: Completed
