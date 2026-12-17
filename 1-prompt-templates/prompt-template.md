@@ -33,14 +33,14 @@ Return the result in a structured format containing:
 ## Scores (1 to 5)
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |------|---------|-----------|--------|------|----------|
-| ChatGPT | before | |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+| ChatGPT | before |2 | 1 | 3 | 2 |
+| ChatGPT | after | 5 | 5 | 5 | 4|
+| Gemini | before | 2 | 2 | 3  |2 |
+| Gemini | after | 5 | 5 | 4 | 4 |
+| Claude | before | 2 | 2 | 3 | 2 |
+| Claude | after | 5 | 5 |  5| 4 |
+| Copilot | before | 2 | 2 | 3 | 2 |
+| Copilot | after | 5 | 5 | 4 |  4|
 
 ## Failure observed
 The original prompt was too short and did not provide clear instructions. The AI could produce inconsistent categories and might make assumptions when transaction descriptions were unclear.
