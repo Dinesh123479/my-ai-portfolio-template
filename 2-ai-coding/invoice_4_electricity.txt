@@ -1,9 +1,0 @@
-ELECTRICITY BILL
-Company Name: City Electricity Services
-Customer Name: Priya Sharma
-Invoice Number: EB-12045
-Invoice Date: 12 December 2026
-Description: Electricity bill for November 2026
-Billing Amount: INR 1,250.00
-Payment Method: Net Banking
-Payment Status: Successful
