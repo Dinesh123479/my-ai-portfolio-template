@@ -17,5 +17,5 @@ Best regards,
 **Dinesh Murali**  
 Email: dmsdinu2006@gmail.com  
 Phone: 8897090112  
-LinkedIn: Dinesh Murali  
+LinkedIn: dinesh murali  
 GitHub: dinesh123479
