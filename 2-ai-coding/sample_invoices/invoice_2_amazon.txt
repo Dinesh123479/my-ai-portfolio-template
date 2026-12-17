@@ -1,0 +1,9 @@
+ORDER INVOICE
+Company Name: Amazon Retail
+Customer Name: Rahul Kumar
+Invoice Number: AMZ-90231
+Invoice Date: 15 December 2026
+Description: Wireless headphones
+Billing Amount: INR 1,899.00
+Payment Method: Credit Card
+Payment Status: Paid
