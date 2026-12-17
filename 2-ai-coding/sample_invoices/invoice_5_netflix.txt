@@ -1,0 +1,9 @@
+SUBSCRIPTION RECEIPT
+Company Name: Netflix
+Customer Name: Kiran Patel
+Invoice Number: NF-56012
+Invoice Date: 10 December 2026
+Description: Standard monthly subscription
+Billing Amount: INR 499.00
+Payment Method: Debit Card
+Payment Status: Paid
