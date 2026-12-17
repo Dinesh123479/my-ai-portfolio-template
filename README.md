@@ -1,15 +1,24 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Dinesh Murali Surisetty 
 **Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a Computer Science Engineering student interested in Artificial Intelligence, Generative AI, and Python development. I enjoy building practical projects using AI tools and learning how AI can solve real-world problems.
 
 ## Skills I learned
-- 
-- 
+- Prompt Engineering
+
+- Generative AI and AI tools
+
+- Python Programming
+
+- AI-powered application development
+
+- Debugging and problem-solving
+
+- GitHub and project management
 
 ## My work
 | Day | Folder | What is inside |
